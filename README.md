@@ -1,4 +1,7 @@
 # Bell difference sampling: self-contained proofs with numerical checks
+> [!NOTE]
+> AI assistance was used for code cleanup, debugging,
+> and refinement of the notebook's Markdown documentation.
 
 The Gross–Nezami–Walter (GNW) stabilizer test
 ([arXiv:1712.08628](https://arxiv.org/abs/1712.08628), Section 3.1) rests on four
